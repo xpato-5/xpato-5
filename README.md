@@ -27,7 +27,7 @@ Cuánto cobrar por una obra de arte, y de dónde sale cada número.
 ### Nivela
 Finanzas personales: movimientos, metas, deudas y alertas.
 
-<a href="https://nivela.pythonanywhere.com"><img src="vista/nivela.jpg" width="100%" alt="Pantalla de inicio de Nivela"></a>
+<a href="https://nivela.pythonanywhere.com"><img src="vista/nivela.jpg" width="100%" alt="Panel principal de Nivela"></a>
 
 <p align="right"><a href="https://nivela.pythonanywhere.com">Abrir →</a></p>
 
