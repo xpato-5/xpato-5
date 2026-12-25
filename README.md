@@ -1,47 +1,45 @@
-<h1 align="center">Hola, soy Pato 👋</h1>
+<p align="center">
+  <img src="banner.png" width="100%" alt="Banner anime en blanco y negro">
+</p>
+
+<h1 align="center">Hola, soy Pato</h1>
+
+<p align="center"><i>Código, café y calma.</i></p>
 
 <p align="center">
-  Estudiante de Ingeniería de Software en la ULEAM · Manta, Ecuador<br>
-  Construyo aplicaciones web para problemas concretos, con ayuda de IA y mientras aprendo.
+  Ingeniería de Software · ULEAM<br>
+  Manta, Ecuador <img src="https://flagcdn.com/w20/ec.png" width="18" alt="Bandera de Ecuador">
 </p>
+
+<p align="center">Construyo apps web con ayuda de IA y voy aprendiendo cómo funcionan por dentro.</p>
 
 ---
 
 ## Proyectos
 
-### 🎨 CotizArte
-Calculadora para que estudiantes de artes de Ecuador sepan cuánto cobrar por su obra y de dónde sale cada número.
+| CotizArte | Nivela |
+|---|---|
+| Cuánto cobrar por una obra de arte, y de dónde sale cada número. | Finanzas personales: movimientos, metas, deudas y alertas. |
+| [Probar →](https://cotizarte.pythonanywhere.com) | [Abrir →](https://nivela.pythonanywhere.com) |
 
-- 13 disciplinas artísticas y varios métodos de cálculo
-- Funciona en celular y computadora
-- `JavaScript` `Python` `Flask` `SQLite`
+## Aprendiendo
 
-**[Probar la calculadora →](https://cotizarte.pythonanywhere.com)**
-
-### 💰 Nivela
-App de finanzas personales: movimientos, metas, deudas y alertas, con un tutorial guiado por Nivo, un colibrí.
-
-- Diseño pensado primero para el celular
-- Cuentas con verificación por correo
-- `JavaScript` `Python` `Flask` `SQLite`
-
-**[Abrir Nivela →](https://nivela.pythonanywhere.com)**
-
----
-
-## Herramientas
-
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask">
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white" alt="CSS">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-111111?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/SQL-111111?style=flat-square&logo=mysql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=white" alt="Git">
 </p>
 
-## Ahora
+## En la mira
 
-- 📚 Cursando Ingeniería de Software y programación web en SECAP
-- 🛠️ Mejorando CotizArte y Nivela
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML-111111?style=flat-square&logo=html5&logoColor=white" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-111111?style=flat-square&logo=css&logoColor=white" alt="CSS">
+  <img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=white" alt="Linux">
+  <img src="https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Postman-111111?style=flat-square&logo=postman&logoColor=white" alt="Postman">
+  <img src="https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+</p>
