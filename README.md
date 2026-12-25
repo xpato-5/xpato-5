@@ -13,10 +13,19 @@
 
 ## Proyectos
 
-| CotizArte | Nivela |
-|---|---|
-| Cuánto cobrar por una obra de arte, y de dónde sale cada número. | Finanzas personales: movimientos, metas, deudas y alertas. |
-| [Probar →](https://cotizarte.pythonanywhere.com) | [Abrir →](https://nivela.pythonanywhere.com) |
+### CotizArte
+Cuánto cobrar por una obra de arte, y de dónde sale cada número.
+
+<a href="https://cotizarte.pythonanywhere.com"><img src="vista/cotizarte.jpg" width="100%" alt="Pantalla de inicio de CotizArte"></a>
+
+<p align="right"><a href="https://cotizarte.pythonanywhere.com">Probar →</a></p>
+
+### Nivela
+Finanzas personales: movimientos, metas, deudas y alertas.
+
+<a href="https://nivela.pythonanywhere.com"><img src="vista/nivela.jpg" width="100%" alt="Pantalla de inicio de Nivela"></a>
+
+<p align="right"><a href="https://nivela.pythonanywhere.com">Abrir →</a></p>
 
 ## Aprendiendo
 
