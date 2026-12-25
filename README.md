@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.jpg" width="100%" alt="Duna en blanco y negro">
+</p>
+
 <h1 align="center">Hola, soy Pato</h1>
 
 <p align="center"><i>Código, café y calma.</i></p>
