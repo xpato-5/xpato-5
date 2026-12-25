@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="banner.png" width="100%" alt="Banner anime en blanco y negro">
-</p>
-
 <h1 align="center">Hola, soy Pato</h1>
 
 <p align="center"><i>Código, café y calma.</i></p>
